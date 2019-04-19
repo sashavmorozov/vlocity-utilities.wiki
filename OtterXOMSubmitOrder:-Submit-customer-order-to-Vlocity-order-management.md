@@ -48,7 +48,8 @@ The procedure performs the following logic:
 ## Sample Request
 ```javascript
 POST  /services/apexrest/vlocity_cmt/v1/integrationprocedure/Otter_XOMSubmitOrder
-
+```
+```javascript
 {
     "mode": "Sync",
     "orderId": "8014J000000PC2n"

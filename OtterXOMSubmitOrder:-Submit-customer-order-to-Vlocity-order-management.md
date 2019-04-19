@@ -46,7 +46,7 @@ The procedure performs the following logic:
 | 208              | ERROR             | The order with Id {orderId} cannot be submitted because it is not in the Draft state |
 
 ## Sample Request
-```
+```javascript
 POST  /services/apexrest/vlocity_cmt/v1/integrationprocedure/Otter_XOMSubmitOrder
 
 {
@@ -56,7 +56,7 @@ POST  /services/apexrest/vlocity_cmt/v1/integrationprocedure/Otter_XOMSubmitOrde
 ```
 
 ## Sample Response (Success)
-```json
+```javascript
 {
     "code": "305",
     "message": "Submission process for the order with Id 8014J000000PC2nQAG is completed",
@@ -64,7 +64,7 @@ POST  /services/apexrest/vlocity_cmt/v1/integrationprocedure/Otter_XOMSubmitOrde
 }
 ```
 ## Sample Response (Error)
-```json
+```javascript
 {
     "code": "208",
     "message": "The order with Id 8014J000000PC2nQAG cannot be submitted because it is not in the Draft state",

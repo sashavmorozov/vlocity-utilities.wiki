@@ -66,8 +66,7 @@ POST  /services/apexrest/vlocity_cmt/v1/integrationprocedure/Otter_CPQCreateSusp
 {
     "accountId": "0014J000003QMHB",
     "requestDate": "2019-12-01",
-    "suspendReason": "Travel",
-    "assets": "02i4J000000HQ83QAG"
+    "assets": "02i4J000000HQ83QAG,02i4J000000HQ83QAH,02i4J000000HQ83QAK"
 }
 ```
 
